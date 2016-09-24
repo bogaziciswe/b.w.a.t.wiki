@@ -1,6 +1,7 @@
 Welcome to the Bogazici Web Annotation Tool wiki!
 
-[[Summary]]
+[[Resources]]
 
 [[Similar Tools]]
 
+[[Summary]]
